@@ -1,0 +1,3 @@
+Experiment,Epochs,Learning rate,Train accuracy,Validation accuracy,Validation loss
+1. Feature extraction (base frozen),5,0.001,,,
+2. Fine-tuning (from layer 100),5,1e-05,,,
