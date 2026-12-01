@@ -12,3 +12,4 @@ Daily work for my Machine Learning internship.
 - Day 8: Introduction to Deep Learning 
 - Day 9: Convolutional Neural Networks 
 - Day 10: Transfer Learning
+- Day 11: Object detection (Yolo)
