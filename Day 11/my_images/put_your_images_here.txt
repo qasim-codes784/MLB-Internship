@@ -1,1 +1,0 @@
-Put your own photos (.jpg, .png) in this folder and run 01_yolo_practice.py again.
