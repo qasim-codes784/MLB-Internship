@@ -1,0 +1,6 @@
+ultralytics
+gradio
+matplotlib
+pyyaml
+pillow
+numpy
