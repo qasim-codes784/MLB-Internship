@@ -20,7 +20,7 @@ Day-12/
 ├── toolkit/
 │   ├── image_ops.py         
 │   ├── toolkit_cli.py     
-│   ├── streamlit_app.py    \
+│   ├── streamlit_app.py    
 │   └── challenge.py          
 ├── sample_images/           
 ├── output/                  
