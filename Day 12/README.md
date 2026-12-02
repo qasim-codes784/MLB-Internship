@@ -119,6 +119,4 @@ Reasons to use grayscale:
 
 Photos were downscaled to a maximum side of 1600 px to keep the repo small. `challenge.py` processes every image in `sample_images/`, so to add more, drop them in and rerun it.
 
-## Demo video
 
-📹 `demo.mp4` / link: _add here_ (3–5 min: CLI walkthrough → Streamlit app → challenge results)
