@@ -14,3 +14,4 @@ Daily work for my Machine Learning internship.
 - Day 10: Transfer Learning
 - Day 11: Object detection (Yolo)
 - Day 12: Computer Vision Basics with OpenCV
+- Day 12: Computer Vision Basics with OpenCV
