@@ -1,0 +1,6 @@
+image,page_found,tilt_deg,output_size,contrast_before,contrast_after,paper_level_before,paper_level_after
+11_report_tilted,True,15.9,901x1029,54.2,74.2,211.0,254.0
+08_letter_steep,True,14.8,881x1136,33.3,62.2,226.0,255.0
+10_form_lowcontrast,True,10.7,815x1127,17.1,46.0,210.0,255.0
+03_receipt_skewed,True,9.6,926x1347,32.8,38.6,197.0,253.0
+02_letter_dark,True,9.3,885x1110,28.1,62.5,158.0,255.0

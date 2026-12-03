@@ -1,0 +1,13 @@
+image,page_found,tilt_deg,output_size,contrast_before,contrast_after,paper_level_before,paper_level_after
+01_invoice_tilted,True,3.9,881x1160,24.6,42.4,221.0,255.0
+02_letter_dark,True,9.3,885x1110,28.1,62.5,158.0,255.0
+03_receipt_skewed,True,9.6,926x1347,32.8,38.6,197.0,253.0
+04_form_noisy,True,2.6,1105x1132,31.7,45.0,244.0,255.0
+05_report_shadow,True,7.4,953x1236,52.2,72.1,207.0,254.0
+06_notes_washed,True,4.7,850x1058,13.9,39.2,227.0,255.0
+07_invoice_lowlight,True,8.4,1011x1257,18.1,42.7,122.0,253.0
+08_letter_steep,True,14.8,881x1136,33.3,62.2,226.0,255.0
+09_receipt_noisy,True,4.2,934x1197,26.2,38.9,230.0,253.0
+10_form_lowcontrast,True,10.7,815x1127,17.1,46.0,210.0,255.0
+11_report_tilted,True,15.9,901x1029,54.2,74.2,211.0,254.0
+12_notes_skewed,True,4.4,1012x1196,21.2,38.4,182.0,254.0

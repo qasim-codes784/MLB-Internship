@@ -1,0 +1,9 @@
+,OCR match %,Change vs full pipeline
+Raw photo (grayscale only),80.1,-18.3
+Full pipeline,98.4,0.0
+No perspective correction,70.4,-28.0
+No noise reduction,95.6,-2.8
+No brightness fix (shadow removal),94.4,-4.0
+No contrast stretch,99.0,0.6
+No sharpening,98.2,-0.2
+Full pipeline + CLAHE,98.5,0.1
