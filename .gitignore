@@ -5,3 +5,4 @@ site-packages/
 node_modules/
 __pycache__/
 *.pyc
+"venv/" 
