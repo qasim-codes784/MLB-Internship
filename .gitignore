@@ -1,0 +1,7 @@
+venv/
+.venv/
+env/
+site-packages/
+node_modules/
+__pycache__/
+*.pyc
