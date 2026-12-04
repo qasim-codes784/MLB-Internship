@@ -1,0 +1,13 @@
+image,detected,method,canny_low,canny_high,doc_area_pct
+01_scan_straight,YES,low Canny + approxPolyDP eps=0.02,20,60,84.0
+02_scan_invoice,YES,auto Canny + approxPolyDP eps=0.02,160,255,76.0
+03_phone_desk,YES,auto Canny + approxPolyDP eps=0.02,87,172,45.5
+04_phone_wood,YES,auto Canny + approxPolyDP eps=0.02,93,184,48.5
+05_phone_shadow,YES,auto Canny + approxPolyDP eps=0.02,83,166,44.9
+06_tilted_15deg,YES,auto Canny + approxPolyDP eps=0.02,85,170,39.4
+07_tilted_perspective,YES,auto Canny + approxPolyDP eps=0.02,48,97,43.6
+08_uneven_lighting,YES,auto Canny + approxPolyDP eps=0.02,86,171,54.6
+09_diagonal_shadow,YES,auto Canny + approxPolyDP eps=0.02,47,94,47.9
+10_slightly_blurred,YES,auto Canny + approxPolyDP eps=0.02,89,176,46.2
+11_blur_and_shadow,YES,auto Canny + approxPolyDP eps=0.02,81,160,47.7
+12_tilted_low_contrast,YES,auto Canny + approxPolyDP eps=0.02,92,183,39.4

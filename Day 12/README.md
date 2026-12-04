@@ -6,25 +6,25 @@ Foundations of Computer Vision: how images are stored in OpenCV and how to manip
 
 ```
 Day-12/
-├── practice/                
-│   ├── _common.py            
-│   ├── p01_read_info.py      
+├── practice/                 # Coding practice programs (1 file per task)
+│   ├── _common.py            # shared paths, MY_NAME, safe show()
+│   ├── p01_read_info.py      # dimensions, channels, file size
 │   ├── p02_grayscale.py
 │   ├── p03_resize.py
 │   ├── p04_crop.py
-│   ├── p05_rotate.py       
+│   ├── p05_rotate.py         # 90 / 180 / 270 (+45 bonus)
 │   ├── p06_flip.py
-│   ├── p07_draw_text.py      
-│   ├── p08_bonus.py          
-│   └── run_all.py           
+│   ├── p07_draw_text.py      # rectangle, circle, line, polygon, name + date
+│   ├── p08_bonus.py          # brightness/contrast, BGR vs RGB, side-by-side
+│   └── run_all.py            # runs everything, no windows
 ├── toolkit/
-│   ├── image_ops.py         
-│   ├── toolkit_cli.py     
-│   ├── streamlit_app.py    
-│   └── challenge.py          
-├── sample_images/           
-├── output/                  
-├── challenge_results/<image>/ 
+│   ├── image_ops.py          # ALL reusable operations (single source of truth)
+│   ├── toolkit_cli.py        # menu-driven app (with undo / reset)
+│   ├── streamlit_app.py      # web UI: upload → operate → preview → download
+│   └── challenge.py          # applies every operation to all 5 images
+├── sample_images/            # landscape(_2), person(_2), vehicle(_2), object, document
+├── output/                   # practice outputs (+ output/toolkit, output/streamlit)
+├── challenge_results/<image>/ # 16 outputs per image + contact_sheet.jpg
 ├── requirements.txt
 └── README.md
 ```
@@ -34,11 +34,11 @@ Day-12/
 ```bash
 pip install -r requirements.txt
 
-python practice/run_all.py               
-python practice/p01_read_info.py my.jpg    
-python toolkit/toolkit_cli.py             
-streamlit run toolkit/streamlit_app.py    
-python toolkit/challenge.py "My Name Qasim"  
+python practice/run_all.py                 # all practice programs (or run each p0X file alone)
+python practice/p01_read_info.py my.jpg    # any script accepts an image path
+python toolkit/toolkit_cli.py              # menu app
+streamlit run toolkit/streamlit_app.py     # web app → http://localhost:8501
+python toolkit/challenge.py "Your Name"    # challenge task
 ```
 
 Set your name in `practice/_common.py` (`MY_NAME`). Set `NO_SHOW=1` to skip OpenCV windows.
@@ -119,4 +119,6 @@ Reasons to use grayscale:
 
 Photos were downscaled to a maximum side of 1600 px to keep the repo small. `challenge.py` processes every image in `sample_images/`, so to add more, drop them in and rerun it.
 
+## Demo video
 
+📹 `demo.mp4` / link: _add here_ (3–5 min: CLI walkthrough → Streamlit app → challenge results)

@@ -16,3 +16,4 @@ Daily work for my Machine Learning internship.
 - Day 12: Computer Vision Basics with OpenCV
 
 - Day 13: Image Transformations and Image Enhancement 
+- Day 14: Edge Detection and Morphological Operations 
