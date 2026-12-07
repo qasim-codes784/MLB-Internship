@@ -17,4 +17,4 @@ Daily work for my Machine Learning internship.
 
 - Day 13: Image Transformations and Image Enhancement 
 - Day 14: Edge Detection and Morphological Operations 
-- Day 15: Contours and Shape Detection (see Day 15 folder)
+- Day 15: Contours and Shape Detection
