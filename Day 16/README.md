@@ -6,19 +6,19 @@ A video is just a sequence of images (frames). This day's work reads videos and 
 
 ```
 Day-16/
-├── video_processing.py        # recorded video → properties, live preview, processed output
-├── webcam_processing.py       # live webcam → real-time processing + recording
-├── challenge_three_videos.py  # batch-processes all 3 videos + comparison table/PNGs
-├── make_dataset_videos.py     # builds the 3 input videos (50/60 FPS) from dataset frames
-├── dataset_analysis.py        # summary + chart of the dataset's per-frame CSV
-├── h264.py                    # optional ffmpeg re-encode (keeps files small)
+├── video_processing.py        
+├── webcam_processing.py       
+├── challenge_three_videos.py  
+├── make_dataset_videos.py     
+├── dataset_analysis.py       
+├── h264.py                    
 ├── dataset/
-│   ├── images/                # dataset frames: 00_1.png, 00_16.png, 00_76.png
-│   ├── csv/                   # vehicle_data_with_speed.csv, scaled_vehicle_data.csv
+│   ├── images/               
+│   ├── csv/                 
 │   └── dataset_overview.png
 ├── videos/
-│   ├── input/                 # original videos
-│   └── output/                # processed videos + side-by-side comparison PNGs
+│   ├── input/              
+│   └── output/               
 └── README.md
 ```
 
@@ -27,11 +27,11 @@ Day-16/
 ```powershell
 pip install opencv-python numpy pandas matplotlib
 
-python make_dataset_videos.py                                    # build the 3 input clips
-python video_processing.py videos/input/video1_traffic_clean.mp4 # one video, live preview
-python challenge_three_videos.py                                 # all 3 videos (challenge task)
-python webcam_processing.py                                      # webcam
-python dataset_analysis.py                                       # dataset CSV summary
+python make_dataset_videos.py                                   
+python video_processing.py videos/input/video1_traffic_clean.mp4 
+python challenge_three_videos.py                                 
+python webcam_processing.py                                     
+python dataset_analysis.py                                    
 ```
 
 | Script | Keys |
@@ -147,8 +147,4 @@ Side-by-side frames are in `videos/output/*_comparison.png`.
 - **Watermark in a dataset frame:** `00_16.png` had an "Activate Windows" overlay in the corner, which would have produced fake edges, so it is cropped off before building the video.
 - **End of video:** `cap.read()` returns `ok = False` at the end. The loop must check it, or the next step crashes on a `None` frame.
 
-## Screen recording
 
-`screen_recording.mp4` (3–5 min): running `video_processing.py` on each video with the live FPS overlay, the challenge batch table, and `webcam_processing.py` with the trackbars.
-
-Note: the video files are not stored in this repository because of their size. Run make_dataset_videos.py to build the input videos, then run challenge_three_videos.py.
