@@ -93,49 +93,14 @@ Notes from the samples:
 
 ## How to run (Windows PowerShell)
 ```powershell
-# 1) Go to the project (unzip first if it's still a .zip)
-cd $HOME\Downloads\Project1
-
-# 2) Virtual env + deps
-python -m venv .venv
-Set-ExecutionPolicy -Scope Process Bypass
-.\.venv\Scripts\Activate.ps1
-pip install -r requirements.txt
-
-# 3) Calibrate slot maps (already included in data/slots/, rerun to rebuild)
-python main.py calibrate --image data/samples/cctv/cctv_1008.jpg     --rows data/slots/cctv_rows.json   --out data/slots/cctv_slots.json
-python main.py calibrate --image data/samples/aerial/aerial_1529.jpg --rows data/slots/aerial_rows.json --out data/slots/aerial_slots.json
-
-# 4) Analyze (hybrid YOLO + OpenCV; yolov8n.pt downloads on the first run)
-python main.py analyze --input data/samples/cctv   --slots data/slots/cctv_slots.json
-python main.py analyze --input data/samples/aerial --slots data/slots/aerial_slots.json --tiles 2 --weights yolov8s.pt
-
-# Optional
-python main.py analyze --input data/samples/cctv --slots data/slots/cctv_slots.json --mode classical   # OpenCV only
-python main.py analyze --input <dir> --slots <json> --reference <empty_lot.jpg>                       # add empty-frame differencing
-python main.py calibrate --image <frame.jpg> --gt <frame.xml> --out <slots.json>                      # PKLot XML ground truth
-python main.py calibrate --image <busy_frame.jpg> --auto --out <slots.json>                           # infer slots from YOLO
-python tests/smoke_test.py                                                                            # offline sanity check
-```
-
-### Videos
-```powershell
-# Drone over the parking lot (fixed view): slot occupancy on every 5th frame
+cd "C:\Project1 (1)\Project1"
+conda activate parking
+dir
 python main.py video --input data/videos/drone_parking.mp4 --slots data/slots/drone_slots.json --tiles 2 --weights yolov8s.pt --show
-
-# Same, OpenCV only (no YOLO, faster, ~2 min on a laptop)
 python main.py video --input data/videos/drone_parking.mp4 --slots data/slots/drone_slots.json --mode classical --show
-
-# Beach road (moving drone): count vehicles per frame (needs YOLO)
-python main.py video --input data/videos/beach_road.mp4 --count-only --weights yolov8s.pt --show
-
-# Useful flags: --seconds 5 (quick test)  --stride 10 (faster)  --no-stabilize (fixed CCTV camera)
-
-# Rebuild the drone slot map (only if you change drone_blocks.json)
-python main.py calibrate --image data/videos/drone_parking.mp4 --time 0 --lines data/slots/drone_blocks.json --out data/slots/drone_slots.json
 ```
 `--show` opens a live window (press **q** to stop). Results land in `outputs/video/` and `outputs/reports/`. If the output .mp4 won't play in the Windows player, open it in VLC.
 
 To use your own video: grab a frame (`calibrate --image your.mp4 --time 0 ...` saves it as `*_frame.png`), outline the blocks in a JSON like `drone_blocks.json` (or a row template for an angled CCTV view), calibrate, then run `video`.
 
-Note: the two sample videos are not stored in this repository because of their size. Put drone_parking.mp4 and beach_road.mp4 in data/videos/ before running the video command.
+Note: the  sample videos are not stored in this repository because of their size. Put drone_parking.mp4  in data/videos/ before running the video command.
