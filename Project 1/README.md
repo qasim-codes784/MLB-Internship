@@ -45,21 +45,20 @@ Python 3.10+, OpenCV, NumPy, Ultralytics YOLOv8 (PyTorch).
 ## Project structure
 ```
 Project1/
-├── main.py                   # CLI: calibrate / analyze
+├── main.py                 
 ├── parking/
-│   ├── preprocess.py         # CLAHE, Canny, morphology, paint mask, perspective warp
-│   ├── slots.py              # slot I/O, row templates (homography), PKLot XML, auto mode
-│   ├── detector.py           # YOLOv8 wrapper + tiling + NMS
-│   ├── occupancy.py          # classical features, YOLO coverage, fusion
-│   ├── visualize.py          # overlays, stats bar, pipeline montage
-│   └── pipeline.py           # one-image analysis
+│   ├── preprocess.py        
+│   ├── slots.py           
+│   ├── detector.py           
+│   ├── occupancy.py       
+│   ├── visualize.py       
 ├── data/
-│   ├── samples/cctv/         # sample input images
+│   ├── samples/cctv/        
 │   ├── samples/aerial/
-│   ├── videos/               # drone_parking.mp4, beach_road.mp4
-│   └── slots/                # row templates, slot maps, calibration previews
-├── tests/smoke_test.py       # offline check of the full hybrid pipeline
-├── outputs/                  # annotated/, debug/, reports/, summary.json
+│   ├── videos/            
+│   └── slots/               
+├── tests/smoke_test.py      
+├── outputs/                 
 ├── requirements.txt
 └── README.md
 ```
