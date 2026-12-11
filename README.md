@@ -22,3 +22,4 @@ Daily work for my Machine Learning internship.
 - Day 17: Project 1 (Smart Parking Lot Occupancy Analyzer)  Modular pipeline architecture ( preprocess.py ,  detector.py ,  occupancy.py , visualize.py, pipeline.py), YOLOv8 vehicle filtering, CLAHE preprocessing,   and polygon slot occupancy matching
 - Day 18: Project 1 (Smart Parking Lot Occupancy Analyzer)  Homography slot calibration ( slots.py ), ORB + RANSAC drone video stabilization ( video.py ), EMA + hysteresis temporal smoothing, vehicle counting mode,   and unified CLI ( main.py )
 
+- Project 1: Smart Parking Lot Occupancy Analyzer (see Project 1 folder)

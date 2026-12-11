@@ -1,0 +1,1458 @@
+[
+ {
+  "frame": 0,
+  "time_s": 0.0,
+  "total": 433,
+  "occupied": 276,
+  "vacant": 157,
+  "occupancy_rate": 0.6374
+ },
+ {
+  "frame": 5,
+  "time_s": 0.17,
+  "total": 433,
+  "occupied": 276,
+  "vacant": 157,
+  "occupancy_rate": 0.6374
+ },
+ {
+  "frame": 10,
+  "time_s": 0.33,
+  "total": 433,
+  "occupied": 276,
+  "vacant": 157,
+  "occupancy_rate": 0.6374
+ },
+ {
+  "frame": 15,
+  "time_s": 0.5,
+  "total": 433,
+  "occupied": 276,
+  "vacant": 157,
+  "occupancy_rate": 0.6374
+ },
+ {
+  "frame": 20,
+  "time_s": 0.67,
+  "total": 433,
+  "occupied": 276,
+  "vacant": 157,
+  "occupancy_rate": 0.6374
+ },
+ {
+  "frame": 25,
+  "time_s": 0.83,
+  "total": 433,
+  "occupied": 276,
+  "vacant": 157,
+  "occupancy_rate": 0.6374
+ },
+ {
+  "frame": 30,
+  "time_s": 1.0,
+  "total": 433,
+  "occupied": 276,
+  "vacant": 157,
+  "occupancy_rate": 0.6374
+ },
+ {
+  "frame": 35,
+  "time_s": 1.17,
+  "total": 433,
+  "occupied": 276,
+  "vacant": 157,
+  "occupancy_rate": 0.6374
+ },
+ {
+  "frame": 40,
+  "time_s": 1.33,
+  "total": 433,
+  "occupied": 276,
+  "vacant": 157,
+  "occupancy_rate": 0.6374
+ },
+ {
+  "frame": 45,
+  "time_s": 1.5,
+  "total": 433,
+  "occupied": 276,
+  "vacant": 157,
+  "occupancy_rate": 0.6374
+ },
+ {
+  "frame": 50,
+  "time_s": 1.67,
+  "total": 433,
+  "occupied": 276,
+  "vacant": 157,
+  "occupancy_rate": 0.6374
+ },
+ {
+  "frame": 55,
+  "time_s": 1.84,
+  "total": 433,
+  "occupied": 277,
+  "vacant": 156,
+  "occupancy_rate": 0.6397
+ },
+ {
+  "frame": 60,
+  "time_s": 2.0,
+  "total": 433,
+  "occupied": 277,
+  "vacant": 156,
+  "occupancy_rate": 0.6397
+ },
+ {
+  "frame": 65,
+  "time_s": 2.17,
+  "total": 433,
+  "occupied": 277,
+  "vacant": 156,
+  "occupancy_rate": 0.6397
+ },
+ {
+  "frame": 70,
+  "time_s": 2.34,
+  "total": 433,
+  "occupied": 277,
+  "vacant": 156,
+  "occupancy_rate": 0.6397
+ },
+ {
+  "frame": 75,
+  "time_s": 2.5,
+  "total": 433,
+  "occupied": 277,
+  "vacant": 156,
+  "occupancy_rate": 0.6397
+ },
+ {
+  "frame": 80,
+  "time_s": 2.67,
+  "total": 433,
+  "occupied": 277,
+  "vacant": 156,
+  "occupancy_rate": 0.6397
+ },
+ {
+  "frame": 85,
+  "time_s": 2.84,
+  "total": 433,
+  "occupied": 276,
+  "vacant": 157,
+  "occupancy_rate": 0.6374
+ },
+ {
+  "frame": 90,
+  "time_s": 3.0,
+  "total": 433,
+  "occupied": 276,
+  "vacant": 157,
+  "occupancy_rate": 0.6374
+ },
+ {
+  "frame": 95,
+  "time_s": 3.17,
+  "total": 433,
+  "occupied": 276,
+  "vacant": 157,
+  "occupancy_rate": 0.6374
+ },
+ {
+  "frame": 100,
+  "time_s": 3.34,
+  "total": 433,
+  "occupied": 276,
+  "vacant": 157,
+  "occupancy_rate": 0.6374
+ },
+ {
+  "frame": 105,
+  "time_s": 3.5,
+  "total": 433,
+  "occupied": 276,
+  "vacant": 157,
+  "occupancy_rate": 0.6374
+ },
+ {
+  "frame": 110,
+  "time_s": 3.67,
+  "total": 433,
+  "occupied": 276,
+  "vacant": 157,
+  "occupancy_rate": 0.6374
+ },
+ {
+  "frame": 115,
+  "time_s": 3.84,
+  "total": 433,
+  "occupied": 276,
+  "vacant": 157,
+  "occupancy_rate": 0.6374
+ },
+ {
+  "frame": 120,
+  "time_s": 4.0,
+  "total": 433,
+  "occupied": 275,
+  "vacant": 158,
+  "occupancy_rate": 0.6351
+ },
+ {
+  "frame": 125,
+  "time_s": 4.17,
+  "total": 433,
+  "occupied": 275,
+  "vacant": 158,
+  "occupancy_rate": 0.6351
+ },
+ {
+  "frame": 130,
+  "time_s": 4.34,
+  "total": 433,
+  "occupied": 275,
+  "vacant": 158,
+  "occupancy_rate": 0.6351
+ },
+ {
+  "frame": 135,
+  "time_s": 4.5,
+  "total": 433,
+  "occupied": 275,
+  "vacant": 158,
+  "occupancy_rate": 0.6351
+ },
+ {
+  "frame": 140,
+  "time_s": 4.67,
+  "total": 433,
+  "occupied": 275,
+  "vacant": 158,
+  "occupancy_rate": 0.6351
+ },
+ {
+  "frame": 145,
+  "time_s": 4.84,
+  "total": 433,
+  "occupied": 275,
+  "vacant": 158,
+  "occupancy_rate": 0.6351
+ },
+ {
+  "frame": 150,
+  "time_s": 5.0,
+  "total": 433,
+  "occupied": 275,
+  "vacant": 158,
+  "occupancy_rate": 0.6351
+ },
+ {
+  "frame": 155,
+  "time_s": 5.17,
+  "total": 433,
+  "occupied": 275,
+  "vacant": 158,
+  "occupancy_rate": 0.6351
+ },
+ {
+  "frame": 160,
+  "time_s": 5.34,
+  "total": 433,
+  "occupied": 275,
+  "vacant": 158,
+  "occupancy_rate": 0.6351
+ },
+ {
+  "frame": 165,
+  "time_s": 5.51,
+  "total": 433,
+  "occupied": 275,
+  "vacant": 158,
+  "occupancy_rate": 0.6351
+ },
+ {
+  "frame": 170,
+  "time_s": 5.67,
+  "total": 433,
+  "occupied": 275,
+  "vacant": 158,
+  "occupancy_rate": 0.6351
+ },
+ {
+  "frame": 175,
+  "time_s": 5.84,
+  "total": 433,
+  "occupied": 275,
+  "vacant": 158,
+  "occupancy_rate": 0.6351
+ },
+ {
+  "frame": 180,
+  "time_s": 6.01,
+  "total": 433,
+  "occupied": 275,
+  "vacant": 158,
+  "occupancy_rate": 0.6351
+ },
+ {
+  "frame": 185,
+  "time_s": 6.17,
+  "total": 433,
+  "occupied": 275,
+  "vacant": 158,
+  "occupancy_rate": 0.6351
+ },
+ {
+  "frame": 190,
+  "time_s": 6.34,
+  "total": 433,
+  "occupied": 275,
+  "vacant": 158,
+  "occupancy_rate": 0.6351
+ },
+ {
+  "frame": 195,
+  "time_s": 6.51,
+  "total": 433,
+  "occupied": 275,
+  "vacant": 158,
+  "occupancy_rate": 0.6351
+ },
+ {
+  "frame": 200,
+  "time_s": 6.67,
+  "total": 433,
+  "occupied": 275,
+  "vacant": 158,
+  "occupancy_rate": 0.6351
+ },
+ {
+  "frame": 205,
+  "time_s": 6.84,
+  "total": 433,
+  "occupied": 275,
+  "vacant": 158,
+  "occupancy_rate": 0.6351
+ },
+ {
+  "frame": 210,
+  "time_s": 7.01,
+  "total": 433,
+  "occupied": 275,
+  "vacant": 158,
+  "occupancy_rate": 0.6351
+ },
+ {
+  "frame": 215,
+  "time_s": 7.17,
+  "total": 433,
+  "occupied": 276,
+  "vacant": 157,
+  "occupancy_rate": 0.6374
+ },
+ {
+  "frame": 220,
+  "time_s": 7.34,
+  "total": 433,
+  "occupied": 276,
+  "vacant": 157,
+  "occupancy_rate": 0.6374
+ },
+ {
+  "frame": 225,
+  "time_s": 7.51,
+  "total": 433,
+  "occupied": 276,
+  "vacant": 157,
+  "occupancy_rate": 0.6374
+ },
+ {
+  "frame": 230,
+  "time_s": 7.67,
+  "total": 433,
+  "occupied": 276,
+  "vacant": 157,
+  "occupancy_rate": 0.6374
+ },
+ {
+  "frame": 235,
+  "time_s": 7.84,
+  "total": 433,
+  "occupied": 276,
+  "vacant": 157,
+  "occupancy_rate": 0.6374
+ },
+ {
+  "frame": 240,
+  "time_s": 8.01,
+  "total": 433,
+  "occupied": 276,
+  "vacant": 157,
+  "occupancy_rate": 0.6374
+ },
+ {
+  "frame": 245,
+  "time_s": 8.17,
+  "total": 433,
+  "occupied": 275,
+  "vacant": 158,
+  "occupancy_rate": 0.6351
+ },
+ {
+  "frame": 250,
+  "time_s": 8.34,
+  "total": 433,
+  "occupied": 275,
+  "vacant": 158,
+  "occupancy_rate": 0.6351
+ },
+ {
+  "frame": 255,
+  "time_s": 8.51,
+  "total": 433,
+  "occupied": 275,
+  "vacant": 158,
+  "occupancy_rate": 0.6351
+ },
+ {
+  "frame": 260,
+  "time_s": 8.68,
+  "total": 433,
+  "occupied": 275,
+  "vacant": 158,
+  "occupancy_rate": 0.6351
+ },
+ {
+  "frame": 265,
+  "time_s": 8.84,
+  "total": 433,
+  "occupied": 275,
+  "vacant": 158,
+  "occupancy_rate": 0.6351
+ },
+ {
+  "frame": 270,
+  "time_s": 9.01,
+  "total": 433,
+  "occupied": 275,
+  "vacant": 158,
+  "occupancy_rate": 0.6351
+ },
+ {
+  "frame": 275,
+  "time_s": 9.18,
+  "total": 433,
+  "occupied": 275,
+  "vacant": 158,
+  "occupancy_rate": 0.6351
+ },
+ {
+  "frame": 280,
+  "time_s": 9.34,
+  "total": 433,
+  "occupied": 275,
+  "vacant": 158,
+  "occupancy_rate": 0.6351
+ },
+ {
+  "frame": 285,
+  "time_s": 9.51,
+  "total": 433,
+  "occupied": 275,
+  "vacant": 158,
+  "occupancy_rate": 0.6351
+ },
+ {
+  "frame": 290,
+  "time_s": 9.68,
+  "total": 433,
+  "occupied": 275,
+  "vacant": 158,
+  "occupancy_rate": 0.6351
+ },
+ {
+  "frame": 295,
+  "time_s": 9.84,
+  "total": 433,
+  "occupied": 276,
+  "vacant": 157,
+  "occupancy_rate": 0.6374
+ },
+ {
+  "frame": 300,
+  "time_s": 10.01,
+  "total": 433,
+  "occupied": 276,
+  "vacant": 157,
+  "occupancy_rate": 0.6374
+ },
+ {
+  "frame": 305,
+  "time_s": 10.18,
+  "total": 433,
+  "occupied": 277,
+  "vacant": 156,
+  "occupancy_rate": 0.6397
+ },
+ {
+  "frame": 310,
+  "time_s": 10.34,
+  "total": 433,
+  "occupied": 277,
+  "vacant": 156,
+  "occupancy_rate": 0.6397
+ },
+ {
+  "frame": 315,
+  "time_s": 10.51,
+  "total": 433,
+  "occupied": 277,
+  "vacant": 156,
+  "occupancy_rate": 0.6397
+ },
+ {
+  "frame": 320,
+  "time_s": 10.68,
+  "total": 433,
+  "occupied": 277,
+  "vacant": 156,
+  "occupancy_rate": 0.6397
+ },
+ {
+  "frame": 325,
+  "time_s": 10.84,
+  "total": 433,
+  "occupied": 278,
+  "vacant": 155,
+  "occupancy_rate": 0.642
+ },
+ {
+  "frame": 330,
+  "time_s": 11.01,
+  "total": 433,
+  "occupied": 278,
+  "vacant": 155,
+  "occupancy_rate": 0.642
+ },
+ {
+  "frame": 335,
+  "time_s": 11.18,
+  "total": 433,
+  "occupied": 278,
+  "vacant": 155,
+  "occupancy_rate": 0.642
+ },
+ {
+  "frame": 340,
+  "time_s": 11.34,
+  "total": 433,
+  "occupied": 279,
+  "vacant": 154,
+  "occupancy_rate": 0.6443
+ },
+ {
+  "frame": 345,
+  "time_s": 11.51,
+  "total": 433,
+  "occupied": 279,
+  "vacant": 154,
+  "occupancy_rate": 0.6443
+ },
+ {
+  "frame": 350,
+  "time_s": 11.68,
+  "total": 433,
+  "occupied": 280,
+  "vacant": 153,
+  "occupancy_rate": 0.6467
+ },
+ {
+  "frame": 355,
+  "time_s": 11.85,
+  "total": 433,
+  "occupied": 280,
+  "vacant": 153,
+  "occupancy_rate": 0.6467
+ },
+ {
+  "frame": 360,
+  "time_s": 12.01,
+  "total": 433,
+  "occupied": 280,
+  "vacant": 153,
+  "occupancy_rate": 0.6467
+ },
+ {
+  "frame": 365,
+  "time_s": 12.18,
+  "total": 433,
+  "occupied": 280,
+  "vacant": 153,
+  "occupancy_rate": 0.6467
+ },
+ {
+  "frame": 370,
+  "time_s": 12.35,
+  "total": 433,
+  "occupied": 280,
+  "vacant": 153,
+  "occupancy_rate": 0.6467
+ },
+ {
+  "frame": 375,
+  "time_s": 12.51,
+  "total": 433,
+  "occupied": 280,
+  "vacant": 153,
+  "occupancy_rate": 0.6467
+ },
+ {
+  "frame": 380,
+  "time_s": 12.68,
+  "total": 433,
+  "occupied": 280,
+  "vacant": 153,
+  "occupancy_rate": 0.6467
+ },
+ {
+  "frame": 385,
+  "time_s": 12.85,
+  "total": 433,
+  "occupied": 280,
+  "vacant": 153,
+  "occupancy_rate": 0.6467
+ },
+ {
+  "frame": 390,
+  "time_s": 13.01,
+  "total": 433,
+  "occupied": 279,
+  "vacant": 154,
+  "occupancy_rate": 0.6443
+ },
+ {
+  "frame": 395,
+  "time_s": 13.18,
+  "total": 433,
+  "occupied": 279,
+  "vacant": 154,
+  "occupancy_rate": 0.6443
+ },
+ {
+  "frame": 400,
+  "time_s": 13.35,
+  "total": 433,
+  "occupied": 279,
+  "vacant": 154,
+  "occupancy_rate": 0.6443
+ },
+ {
+  "frame": 405,
+  "time_s": 13.51,
+  "total": 433,
+  "occupied": 279,
+  "vacant": 154,
+  "occupancy_rate": 0.6443
+ },
+ {
+  "frame": 410,
+  "time_s": 13.68,
+  "total": 433,
+  "occupied": 279,
+  "vacant": 154,
+  "occupancy_rate": 0.6443
+ },
+ {
+  "frame": 415,
+  "time_s": 13.85,
+  "total": 433,
+  "occupied": 279,
+  "vacant": 154,
+  "occupancy_rate": 0.6443
+ },
+ {
+  "frame": 420,
+  "time_s": 14.01,
+  "total": 433,
+  "occupied": 278,
+  "vacant": 155,
+  "occupancy_rate": 0.642
+ },
+ {
+  "frame": 425,
+  "time_s": 14.18,
+  "total": 433,
+  "occupied": 278,
+  "vacant": 155,
+  "occupancy_rate": 0.642
+ },
+ {
+  "frame": 430,
+  "time_s": 14.35,
+  "total": 433,
+  "occupied": 277,
+  "vacant": 156,
+  "occupancy_rate": 0.6397
+ },
+ {
+  "frame": 435,
+  "time_s": 14.51,
+  "total": 433,
+  "occupied": 277,
+  "vacant": 156,
+  "occupancy_rate": 0.6397
+ },
+ {
+  "frame": 440,
+  "time_s": 14.68,
+  "total": 433,
+  "occupied": 277,
+  "vacant": 156,
+  "occupancy_rate": 0.6397
+ },
+ {
+  "frame": 445,
+  "time_s": 14.85,
+  "total": 433,
+  "occupied": 275,
+  "vacant": 158,
+  "occupancy_rate": 0.6351
+ },
+ {
+  "frame": 450,
+  "time_s": 15.02,
+  "total": 433,
+  "occupied": 274,
+  "vacant": 159,
+  "occupancy_rate": 0.6328
+ },
+ {
+  "frame": 455,
+  "time_s": 15.18,
+  "total": 433,
+  "occupied": 273,
+  "vacant": 160,
+  "occupancy_rate": 0.6305
+ },
+ {
+  "frame": 460,
+  "time_s": 15.35,
+  "total": 433,
+  "occupied": 273,
+  "vacant": 160,
+  "occupancy_rate": 0.6305
+ },
+ {
+  "frame": 465,
+  "time_s": 15.52,
+  "total": 433,
+  "occupied": 273,
+  "vacant": 160,
+  "occupancy_rate": 0.6305
+ },
+ {
+  "frame": 470,
+  "time_s": 15.68,
+  "total": 433,
+  "occupied": 273,
+  "vacant": 160,
+  "occupancy_rate": 0.6305
+ },
+ {
+  "frame": 475,
+  "time_s": 15.85,
+  "total": 433,
+  "occupied": 273,
+  "vacant": 160,
+  "occupancy_rate": 0.6305
+ },
+ {
+  "frame": 480,
+  "time_s": 16.02,
+  "total": 433,
+  "occupied": 273,
+  "vacant": 160,
+  "occupancy_rate": 0.6305
+ },
+ {
+  "frame": 485,
+  "time_s": 16.18,
+  "total": 433,
+  "occupied": 273,
+  "vacant": 160,
+  "occupancy_rate": 0.6305
+ },
+ {
+  "frame": 490,
+  "time_s": 16.35,
+  "total": 433,
+  "occupied": 273,
+  "vacant": 160,
+  "occupancy_rate": 0.6305
+ },
+ {
+  "frame": 495,
+  "time_s": 16.52,
+  "total": 433,
+  "occupied": 273,
+  "vacant": 160,
+  "occupancy_rate": 0.6305
+ },
+ {
+  "frame": 500,
+  "time_s": 16.68,
+  "total": 433,
+  "occupied": 273,
+  "vacant": 160,
+  "occupancy_rate": 0.6305
+ },
+ {
+  "frame": 505,
+  "time_s": 16.85,
+  "total": 433,
+  "occupied": 273,
+  "vacant": 160,
+  "occupancy_rate": 0.6305
+ },
+ {
+  "frame": 510,
+  "time_s": 17.02,
+  "total": 433,
+  "occupied": 273,
+  "vacant": 160,
+  "occupancy_rate": 0.6305
+ },
+ {
+  "frame": 515,
+  "time_s": 17.18,
+  "total": 433,
+  "occupied": 273,
+  "vacant": 160,
+  "occupancy_rate": 0.6305
+ },
+ {
+  "frame": 520,
+  "time_s": 17.35,
+  "total": 433,
+  "occupied": 273,
+  "vacant": 160,
+  "occupancy_rate": 0.6305
+ },
+ {
+  "frame": 525,
+  "time_s": 17.52,
+  "total": 433,
+  "occupied": 273,
+  "vacant": 160,
+  "occupancy_rate": 0.6305
+ },
+ {
+  "frame": 530,
+  "time_s": 17.68,
+  "total": 433,
+  "occupied": 273,
+  "vacant": 160,
+  "occupancy_rate": 0.6305
+ },
+ {
+  "frame": 535,
+  "time_s": 17.85,
+  "total": 433,
+  "occupied": 273,
+  "vacant": 160,
+  "occupancy_rate": 0.6305
+ },
+ {
+  "frame": 540,
+  "time_s": 18.02,
+  "total": 433,
+  "occupied": 273,
+  "vacant": 160,
+  "occupancy_rate": 0.6305
+ },
+ {
+  "frame": 545,
+  "time_s": 18.18,
+  "total": 433,
+  "occupied": 273,
+  "vacant": 160,
+  "occupancy_rate": 0.6305
+ },
+ {
+  "frame": 550,
+  "time_s": 18.35,
+  "total": 433,
+  "occupied": 273,
+  "vacant": 160,
+  "occupancy_rate": 0.6305
+ },
+ {
+  "frame": 555,
+  "time_s": 18.52,
+  "total": 433,
+  "occupied": 273,
+  "vacant": 160,
+  "occupancy_rate": 0.6305
+ },
+ {
+  "frame": 560,
+  "time_s": 18.69,
+  "total": 433,
+  "occupied": 273,
+  "vacant": 160,
+  "occupancy_rate": 0.6305
+ },
+ {
+  "frame": 565,
+  "time_s": 18.85,
+  "total": 433,
+  "occupied": 273,
+  "vacant": 160,
+  "occupancy_rate": 0.6305
+ },
+ {
+  "frame": 570,
+  "time_s": 19.02,
+  "total": 433,
+  "occupied": 273,
+  "vacant": 160,
+  "occupancy_rate": 0.6305
+ },
+ {
+  "frame": 575,
+  "time_s": 19.19,
+  "total": 433,
+  "occupied": 273,
+  "vacant": 160,
+  "occupancy_rate": 0.6305
+ },
+ {
+  "frame": 580,
+  "time_s": 19.35,
+  "total": 433,
+  "occupied": 273,
+  "vacant": 160,
+  "occupancy_rate": 0.6305
+ },
+ {
+  "frame": 585,
+  "time_s": 19.52,
+  "total": 433,
+  "occupied": 273,
+  "vacant": 160,
+  "occupancy_rate": 0.6305
+ },
+ {
+  "frame": 590,
+  "time_s": 19.69,
+  "total": 433,
+  "occupied": 274,
+  "vacant": 159,
+  "occupancy_rate": 0.6328
+ },
+ {
+  "frame": 595,
+  "time_s": 19.85,
+  "total": 433,
+  "occupied": 274,
+  "vacant": 159,
+  "occupancy_rate": 0.6328
+ },
+ {
+  "frame": 600,
+  "time_s": 20.02,
+  "total": 433,
+  "occupied": 273,
+  "vacant": 160,
+  "occupancy_rate": 0.6305
+ },
+ {
+  "frame": 605,
+  "time_s": 20.19,
+  "total": 433,
+  "occupied": 272,
+  "vacant": 161,
+  "occupancy_rate": 0.6282
+ },
+ {
+  "frame": 610,
+  "time_s": 20.35,
+  "total": 433,
+  "occupied": 273,
+  "vacant": 160,
+  "occupancy_rate": 0.6305
+ },
+ {
+  "frame": 615,
+  "time_s": 20.52,
+  "total": 433,
+  "occupied": 273,
+  "vacant": 160,
+  "occupancy_rate": 0.6305
+ },
+ {
+  "frame": 620,
+  "time_s": 20.69,
+  "total": 433,
+  "occupied": 273,
+  "vacant": 160,
+  "occupancy_rate": 0.6305
+ },
+ {
+  "frame": 625,
+  "time_s": 20.85,
+  "total": 433,
+  "occupied": 272,
+  "vacant": 161,
+  "occupancy_rate": 0.6282
+ },
+ {
+  "frame": 630,
+  "time_s": 21.02,
+  "total": 433,
+  "occupied": 272,
+  "vacant": 161,
+  "occupancy_rate": 0.6282
+ },
+ {
+  "frame": 635,
+  "time_s": 21.19,
+  "total": 433,
+  "occupied": 272,
+  "vacant": 161,
+  "occupancy_rate": 0.6282
+ },
+ {
+  "frame": 640,
+  "time_s": 21.35,
+  "total": 433,
+  "occupied": 271,
+  "vacant": 162,
+  "occupancy_rate": 0.6259
+ },
+ {
+  "frame": 645,
+  "time_s": 21.52,
+  "total": 433,
+  "occupied": 271,
+  "vacant": 162,
+  "occupancy_rate": 0.6259
+ },
+ {
+  "frame": 650,
+  "time_s": 21.69,
+  "total": 433,
+  "occupied": 270,
+  "vacant": 163,
+  "occupancy_rate": 0.6236
+ },
+ {
+  "frame": 655,
+  "time_s": 21.86,
+  "total": 433,
+  "occupied": 270,
+  "vacant": 163,
+  "occupancy_rate": 0.6236
+ },
+ {
+  "frame": 660,
+  "time_s": 22.02,
+  "total": 433,
+  "occupied": 270,
+  "vacant": 163,
+  "occupancy_rate": 0.6236
+ },
+ {
+  "frame": 665,
+  "time_s": 22.19,
+  "total": 433,
+  "occupied": 270,
+  "vacant": 163,
+  "occupancy_rate": 0.6236
+ },
+ {
+  "frame": 670,
+  "time_s": 22.36,
+  "total": 433,
+  "occupied": 270,
+  "vacant": 163,
+  "occupancy_rate": 0.6236
+ },
+ {
+  "frame": 675,
+  "time_s": 22.52,
+  "total": 433,
+  "occupied": 270,
+  "vacant": 163,
+  "occupancy_rate": 0.6236
+ },
+ {
+  "frame": 680,
+  "time_s": 22.69,
+  "total": 433,
+  "occupied": 270,
+  "vacant": 163,
+  "occupancy_rate": 0.6236
+ },
+ {
+  "frame": 685,
+  "time_s": 22.86,
+  "total": 433,
+  "occupied": 270,
+  "vacant": 163,
+  "occupancy_rate": 0.6236
+ },
+ {
+  "frame": 690,
+  "time_s": 23.02,
+  "total": 433,
+  "occupied": 270,
+  "vacant": 163,
+  "occupancy_rate": 0.6236
+ },
+ {
+  "frame": 695,
+  "time_s": 23.19,
+  "total": 433,
+  "occupied": 270,
+  "vacant": 163,
+  "occupancy_rate": 0.6236
+ },
+ {
+  "frame": 700,
+  "time_s": 23.36,
+  "total": 433,
+  "occupied": 270,
+  "vacant": 163,
+  "occupancy_rate": 0.6236
+ },
+ {
+  "frame": 705,
+  "time_s": 23.52,
+  "total": 433,
+  "occupied": 270,
+  "vacant": 163,
+  "occupancy_rate": 0.6236
+ },
+ {
+  "frame": 710,
+  "time_s": 23.69,
+  "total": 433,
+  "occupied": 270,
+  "vacant": 163,
+  "occupancy_rate": 0.6236
+ },
+ {
+  "frame": 715,
+  "time_s": 23.86,
+  "total": 433,
+  "occupied": 271,
+  "vacant": 162,
+  "occupancy_rate": 0.6259
+ },
+ {
+  "frame": 720,
+  "time_s": 24.02,
+  "total": 433,
+  "occupied": 270,
+  "vacant": 163,
+  "occupancy_rate": 0.6236
+ },
+ {
+  "frame": 725,
+  "time_s": 24.19,
+  "total": 433,
+  "occupied": 270,
+  "vacant": 163,
+  "occupancy_rate": 0.6236
+ },
+ {
+  "frame": 730,
+  "time_s": 24.36,
+  "total": 433,
+  "occupied": 269,
+  "vacant": 164,
+  "occupancy_rate": 0.6212
+ },
+ {
+  "frame": 735,
+  "time_s": 24.52,
+  "total": 433,
+  "occupied": 269,
+  "vacant": 164,
+  "occupancy_rate": 0.6212
+ },
+ {
+  "frame": 740,
+  "time_s": 24.69,
+  "total": 433,
+  "occupied": 269,
+  "vacant": 164,
+  "occupancy_rate": 0.6212
+ },
+ {
+  "frame": 745,
+  "time_s": 24.86,
+  "total": 433,
+  "occupied": 269,
+  "vacant": 164,
+  "occupancy_rate": 0.6212
+ },
+ {
+  "frame": 750,
+  "time_s": 25.03,
+  "total": 433,
+  "occupied": 269,
+  "vacant": 164,
+  "occupancy_rate": 0.6212
+ },
+ {
+  "frame": 755,
+  "time_s": 25.19,
+  "total": 433,
+  "occupied": 269,
+  "vacant": 164,
+  "occupancy_rate": 0.6212
+ },
+ {
+  "frame": 760,
+  "time_s": 25.36,
+  "total": 433,
+  "occupied": 269,
+  "vacant": 164,
+  "occupancy_rate": 0.6212
+ },
+ {
+  "frame": 765,
+  "time_s": 25.53,
+  "total": 433,
+  "occupied": 269,
+  "vacant": 164,
+  "occupancy_rate": 0.6212
+ },
+ {
+  "frame": 770,
+  "time_s": 25.69,
+  "total": 433,
+  "occupied": 269,
+  "vacant": 164,
+  "occupancy_rate": 0.6212
+ },
+ {
+  "frame": 775,
+  "time_s": 25.86,
+  "total": 433,
+  "occupied": 268,
+  "vacant": 165,
+  "occupancy_rate": 0.6189
+ },
+ {
+  "frame": 780,
+  "time_s": 26.03,
+  "total": 433,
+  "occupied": 268,
+  "vacant": 165,
+  "occupancy_rate": 0.6189
+ },
+ {
+  "frame": 785,
+  "time_s": 26.19,
+  "total": 433,
+  "occupied": 267,
+  "vacant": 166,
+  "occupancy_rate": 0.6166
+ },
+ {
+  "frame": 790,
+  "time_s": 26.36,
+  "total": 433,
+  "occupied": 267,
+  "vacant": 166,
+  "occupancy_rate": 0.6166
+ },
+ {
+  "frame": 795,
+  "time_s": 26.53,
+  "total": 433,
+  "occupied": 267,
+  "vacant": 166,
+  "occupancy_rate": 0.6166
+ },
+ {
+  "frame": 800,
+  "time_s": 26.69,
+  "total": 433,
+  "occupied": 267,
+  "vacant": 166,
+  "occupancy_rate": 0.6166
+ },
+ {
+  "frame": 805,
+  "time_s": 26.86,
+  "total": 433,
+  "occupied": 266,
+  "vacant": 167,
+  "occupancy_rate": 0.6143
+ },
+ {
+  "frame": 810,
+  "time_s": 27.03,
+  "total": 433,
+  "occupied": 266,
+  "vacant": 167,
+  "occupancy_rate": 0.6143
+ },
+ {
+  "frame": 815,
+  "time_s": 27.19,
+  "total": 433,
+  "occupied": 266,
+  "vacant": 167,
+  "occupancy_rate": 0.6143
+ },
+ {
+  "frame": 820,
+  "time_s": 27.36,
+  "total": 433,
+  "occupied": 266,
+  "vacant": 167,
+  "occupancy_rate": 0.6143
+ },
+ {
+  "frame": 825,
+  "time_s": 27.53,
+  "total": 433,
+  "occupied": 266,
+  "vacant": 167,
+  "occupancy_rate": 0.6143
+ },
+ {
+  "frame": 830,
+  "time_s": 27.69,
+  "total": 433,
+  "occupied": 266,
+  "vacant": 167,
+  "occupancy_rate": 0.6143
+ },
+ {
+  "frame": 835,
+  "time_s": 27.86,
+  "total": 433,
+  "occupied": 265,
+  "vacant": 168,
+  "occupancy_rate": 0.612
+ },
+ {
+  "frame": 840,
+  "time_s": 28.03,
+  "total": 433,
+  "occupied": 265,
+  "vacant": 168,
+  "occupancy_rate": 0.612
+ },
+ {
+  "frame": 845,
+  "time_s": 28.19,
+  "total": 433,
+  "occupied": 265,
+  "vacant": 168,
+  "occupancy_rate": 0.612
+ },
+ {
+  "frame": 850,
+  "time_s": 28.36,
+  "total": 433,
+  "occupied": 266,
+  "vacant": 167,
+  "occupancy_rate": 0.6143
+ },
+ {
+  "frame": 855,
+  "time_s": 28.53,
+  "total": 433,
+  "occupied": 266,
+  "vacant": 167,
+  "occupancy_rate": 0.6143
+ },
+ {
+  "frame": 860,
+  "time_s": 28.7,
+  "total": 433,
+  "occupied": 266,
+  "vacant": 167,
+  "occupancy_rate": 0.6143
+ },
+ {
+  "frame": 865,
+  "time_s": 28.86,
+  "total": 433,
+  "occupied": 265,
+  "vacant": 168,
+  "occupancy_rate": 0.612
+ },
+ {
+  "frame": 870,
+  "time_s": 29.03,
+  "total": 433,
+  "occupied": 266,
+  "vacant": 167,
+  "occupancy_rate": 0.6143
+ },
+ {
+  "frame": 875,
+  "time_s": 29.2,
+  "total": 433,
+  "occupied": 266,
+  "vacant": 167,
+  "occupancy_rate": 0.6143
+ },
+ {
+  "frame": 880,
+  "time_s": 29.36,
+  "total": 433,
+  "occupied": 266,
+  "vacant": 167,
+  "occupancy_rate": 0.6143
+ },
+ {
+  "frame": 885,
+  "time_s": 29.53,
+  "total": 433,
+  "occupied": 266,
+  "vacant": 167,
+  "occupancy_rate": 0.6143
+ },
+ {
+  "frame": 890,
+  "time_s": 29.7,
+  "total": 433,
+  "occupied": 266,
+  "vacant": 167,
+  "occupancy_rate": 0.6143
+ },
+ {
+  "frame": 895,
+  "time_s": 29.86,
+  "total": 433,
+  "occupied": 266,
+  "vacant": 167,
+  "occupancy_rate": 0.6143
+ },
+ {
+  "frame": 900,
+  "time_s": 30.03,
+  "total": 433,
+  "occupied": 266,
+  "vacant": 167,
+  "occupancy_rate": 0.6143
+ },
+ {
+  "frame": 905,
+  "time_s": 30.2,
+  "total": 433,
+  "occupied": 266,
+  "vacant": 167,
+  "occupancy_rate": 0.6143
+ }
+]

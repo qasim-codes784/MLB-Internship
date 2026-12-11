@@ -1,0 +1,18 @@
+{
+ "camera": "drone top-down (data/videos/drone_parking.mp4), 1920x1080",
+ "note": "box = [x0, y0, x1, y1] of one parking block; rows = rows back-to-back. Separator lines inside each box are detected automatically.",
+ "image_size": [1920, 1080],
+ "blocks": [
+  {"box": [0, 118, 935, 240], "rows": 2, "slot_width": 43},
+  {"box": [15, 315, 935, 437], "rows": 2},
+  {"box": [15, 510, 940, 632], "rows": 2},
+  {"box": [100, 725, 940, 847], "rows": 2},
+  {"box": [130, 918, 945, 1040], "rows": 2},
+  {"box": [1095, 180, 1780, 242], "rows": 1},
+  {"box": [1095, 318, 1750, 440], "rows": 2},
+  {"box": [1095, 512, 1645, 640], "rows": 2},
+  {"box": [1095, 735, 1600, 800], "rows": 1},
+  {"box": [1095, 800, 1920, 868], "rows": 1},
+  {"box": [1095, 925, 1920, 1070], "rows": 2}
+ ]
+}

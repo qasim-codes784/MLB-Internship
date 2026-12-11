@@ -1,0 +1,18 @@
+[
+ {
+  "image": "aerial_1529.jpg",
+  "total": 227,
+  "occupied": 125,
+  "vacant": 102,
+  "occupancy_rate": 0.5507,
+  "mode": "hybrid"
+ },
+ {
+  "image": "aerial_1553.jpg",
+  "total": 227,
+  "occupied": 77,
+  "vacant": 150,
+  "occupancy_rate": 0.3392,
+  "mode": "hybrid"
+ }
+]
