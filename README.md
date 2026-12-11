@@ -18,4 +18,7 @@ Daily work for my Machine Learning internship.
 - Day 13: Image Transformations and Image Enhancement 
 - Day 14: Edge Detection and Morphological Operations 
 - Day 15: Contours and Shape Detection
-- Day 16: Video Processing with OpenCV 
+- Day 16: Video Processing with OpenCV
+- Day 17: Project 1 (Smart Parking Lot Occupancy Analyzer)  Modular pipeline architecture ( preprocess.py ,  detector.py ,  occupancy.py , visualize.py, pipeline.py), YOLOv8 vehicle filtering, CLAHE preprocessing,   and polygon slot occupancy matching
+- Day 18: Project 1 (Smart Parking Lot Occupancy Analyzer)  Homography slot calibration ( slots.py ), ORB + RANSAC drone video stabilization ( video.py ), EMA + hysteresis temporal smoothing, vehicle counting mode,   and unified CLI ( main.py )
+
