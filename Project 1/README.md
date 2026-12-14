@@ -98,6 +98,10 @@ conda activate parking
 dir
 python main.py video --input data/videos/drone_parking.mp4 --slots data/slots/drone_slots.json --tiles 2 --weights yolov8s.pt --show
 python main.py video --input data/videos/drone_parking.mp4 --slots data/slots/drone_slots.json --mode classical --show
+python -c "import cv2; c=cv2.VideoCapture('data/videos/drone_parking.mp4'); c.set(cv2.CAP_PROP_POS_MSEC, 1000); ok,f=c.read(); cv2.imwrite('data/samples/drone_frame.jpg', f)"
+python main.py analyze --input data/samples/drone_frame.jpg --slots data/slots/drone_slots.json --mode classical
+start outputs\debug\drone_frame_pipeline.png
+start outputs\annotated\drone_frame_annotated.png
 ```
 `--show` opens a live window (press **q** to stop). Results land in `outputs/video/` and `outputs/reports/`. If the output .mp4 won't play in the Windows player, open it in VLC.
 
