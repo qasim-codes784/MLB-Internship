@@ -13,16 +13,32 @@ python -m venv .venv
 
 Activate the environment using the command for your shell.
 
-| Shell | Command |
-| --- | --- |
-| Windows PowerShell | `.venv\Scripts\Activate.ps1` |
-| Windows Command Prompt | `.venv\Scripts\activate.bat` |
-| macOS or Linux | `source .venv/bin/activate` |
+conda activate day17
 
-```bash
-python -m pip install -r requirements.txt
-python -m streamlit run app.py
-```
+$zip = Get-ChildItem "C:\" -Filter "Day*17*.zip" |
+    Select-Object -First 1
+
+if ($zip) {
+    Expand-Archive -LiteralPath $zip.FullName -DestinationPath "$HOME\OCR-Project" -Force
+}
+
+$folders = @("C:\Day 17", "C:\Day-17", "$HOME\OCR-Project")
+
+$app = Get-ChildItem -Path $folders -Filter "app.py" -Recurse -ErrorAction SilentlyContinue |
+    Where-Object { Test-Path (Join-Path $_.DirectoryName "requirements.txt") } |
+    Select-Object -First 1
+
+if ($app) {
+    Set-Location $app.DirectoryName
+    Write-Host "Project found at:" $app.DirectoryName
+    python -m pip install -r requirements.txt
+
+    if ($LASTEXITCODE -eq 0) {
+        python -m streamlit run app.py
+    }
+} else {
+    Write-Host "Day 17 project not found."
+}
 
 Open [localhost:8501](http://localhost:8501). The first extraction needs internet access to download the English recognition and CRAFT detection weights into the user's EasyOCR cache (about 94 MiB unpacked). Later runs reuse them. Press Ctrl+C in the terminal to stop.
 
@@ -74,6 +90,3 @@ Every mode corrects EXIF orientation, composites transparent areas onto white an
 
 Enhancement recovered the coach letter C and the correct time on the ticket. It also improved the memo and label. Grayscale alone removed the menu errors. The sign was already clear. On the book page, words such as “lamp” and “ferry” appeared at the end of the original output. The script note still read “Maya” as “Mava” after enhancement. Fine print and the shadowed journal got worse with sharpening. The combined enhancement test cannot isolate the effect of each individual step.
 
-## Publishing
-
-[GitHub project](https://github.com/qasim-codes784/MLB-Internship/tree/main/Day-17) For [Streamlit Community Cloud](https://share.streamlit.io/), push Day-17 to a GitHub repository, select **Create app**, choose the repository and branch, set the entry point to `Day-17/app.py` and select Python 3.12. If Day-17 itself is the repository root, use `app.py`. Allow network access for the first model download and enough memory for CPU inference. Test with a sample before sharing the deployed URL. Avoid uploading confidential documents to a public app.
