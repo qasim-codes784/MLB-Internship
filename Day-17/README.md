@@ -11,31 +11,7 @@ cd Day-17
 python -m venv .venv
 ```
 
-Activate the environment using the command for your shell.
 
-conda activate day17
-
-$zip = Get-ChildItem "C:\" -Filter "Day*17*.zip" |
-    Select-Object -First 1
-
-if ($zip) {
-    Expand-Archive -LiteralPath $zip.FullName -DestinationPath "$HOME\OCR-Project" -Force
-}
-
-$folders = @("C:\Day 17", "C:\Day-17", "$HOME\OCR-Project")
-
-$app = Get-ChildItem -Path $folders -Filter "app.py" -Recurse -ErrorAction SilentlyContinue |
-    Where-Object { Test-Path (Join-Path $_.DirectoryName "requirements.txt") } |
-    Select-Object -First 1
-
-if ($app) {
-    Set-Location $app.DirectoryName
-    Write-Host "Project found at:" $app.DirectoryName
-    python -m pip install -r requirements.txt
-
-    if ($LASTEXITCODE -eq 0) {
-        python -m streamlit run app.py
-    }
 } else {
     Write-Host "Day 17 project not found."
 }
