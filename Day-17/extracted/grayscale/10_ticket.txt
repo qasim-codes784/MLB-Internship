@@ -1,0 +1,9 @@
+CITY
+RAIL
+East
+Park to
+Central
+Coach
+Seat 144
+Valid
+until 18:30

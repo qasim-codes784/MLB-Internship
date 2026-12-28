@@ -1,0 +1,13 @@
+CITY
+RAIL
+East
+Park
+to
+Central
+Coach
+C
+Seat
+14A
+Valid
+until
+18:30

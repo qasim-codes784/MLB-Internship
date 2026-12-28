@@ -1,0 +1,14 @@
+PINE
+MARKET
+19 March
+2026
+Bread
+3.50
+Tea
+4.00
+Milk
+2.50
+TOTAL
+10 .00
+Paid by
+card

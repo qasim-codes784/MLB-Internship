@@ -1,0 +1,8 @@
+INVOICE 8042
+Oak Street Studio
+Design fee
+S120.00
+Tax
+S12.00
+Amount due
+S132.00
