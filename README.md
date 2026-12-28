@@ -25,3 +25,4 @@ Daily work for my Machine Learning internship.
 - Project 1 (Day 19): Smart Parking Lot Occupancy Analyzer (Complete)
 - Day 20 to - Day 24 ball anotations
 - Day 25 run & test & validation (continue)
+- Day 30 OCR Document Reader
