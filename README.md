@@ -23,7 +23,7 @@ Daily work for my Machine Learning internship.
 - Day 18: Project 1 (Smart Parking Lot Occupancy Analyzer)  Homography slot calibration ( slots.py ), ORB + RANSAC drone video stabilization ( video.py ), EMA + hysteresis temporal smoothing, vehicle counting mode,   and unified CLI ( main.py )
 
 - Project 1 (Day 19): Smart Parking Lot Occupancy Analyzer (Complete)
-- Day 20 to - Day 24 ball anotations
+- Day 20 to - Day 24 ball anotations (64000)
 - Day 25 run & test & validation (continue)
 - Day 26 to 29 A complete end-to-end playlist on Deep Learning where topics like ANN, CNN, and RNN are covered.
 - Day 30 OCR Document Reader
