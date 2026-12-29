@@ -1,0 +1,11 @@
+pair,change,harris_a,harris_b,orb_a,orb_b,good_matches,checked,within_5px,harris_ms_a,harris_ms_b,orb_ms_a,orb_ms_b
+01_motorcycle,Left and right stereo cameras,773,806,1200,1200,245,202,194,14.981,10.691,8.901,5.99
+02_coffee,26 degree rotation,182,137,1150,1144,585,585,581,4.166,4.34,3.326,3.512
+03_camera,35 percent zoom,199,193,1200,1200,299,299,299,3.998,3.717,3.841,3.498
+04_chelsea,Reduced light and contrast,65,66,965,187,170,170,170,1.743,1.577,1.631,0.781
+05_rocket,Perspective change,243,244,829,903,193,193,192,5.21,3.12,2.049,2.19
+06_astronaut,Rotation and reduced scale,240,189,1200,1200,536,536,534,7.352,5.499,7.478,7.262
+07_coins,"Gaussian blur, sigma 1.6",290,83,1166,563,372,372,372,1.795,3.318,4.01,1.189
+08_brick,Horizontal shift by 22 percent,404,315,1200,1200,339,339,324,5.317,4.411,3.791,2.578
+09_grass,Rotation and zoom,3262,2567,1200,1200,416,416,410,9.903,6.015,9.017,8.4
+10_text,Partial occlusion,151,71,517,279,185,185,185,1.076,0.874,1.155,0.923
