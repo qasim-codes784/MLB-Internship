@@ -12,9 +12,6 @@ python -m venv .venv
 ```
 
 
-} else {
-    Write-Host "Day 17 project not found."
-}
 
 Open [localhost:8501](http://localhost:8501). The first extraction needs internet access to download the English recognition and CRAFT detection weights into the user's EasyOCR cache (about 94 MiB unpacked). Later runs reuse them. Press Ctrl+C in the terminal to stop.
 
