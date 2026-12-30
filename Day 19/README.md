@@ -2,8 +2,6 @@
 
 This Streamlit app compares three ways to separate foreground pixels from the background. Keep text, a whole page or a single object. Download the selection as a black-and-white mask or as a transparent PNG.
 
-[MLB-Internship repository](https://github.com/qasim-codes784/MLB-Internship) · [Day-19 folder after publishing](https://github.com/qasim-codes784/MLB-Internship/tree/main/Day-19)
-
 **Public demo** No active Day 19 URL has been verified yet. Follow the ngrok steps below to add your forwarding link.
 
 ![Real handwriting in the Streamlit app](real_preview.png)
@@ -133,32 +131,4 @@ python ngrok_link.py
 
 The helper reads the local agent on port 4040 and looks for an HTTPS tunnel to port 8519. If the agent uses a different port, copy the verified forwarding link into the Public demo line manually.
 
-## Publish Day-19 on GitHub
 
-Run the following in PowerShell from the extracted Day-19 folder. It assumes your existing MLB-Internship checkout is in OneDrive. It stops if the destination already exists or the repository has uncommitted changes.
-
-```powershell
-& {
-    $ErrorActionPreference = 'Stop'
-    $src = (Get-Location).Path
-    $repo = "$HOME\OneDrive\Documents\GitHub\MLB-Internship"
-    if (!(Test-Path "$src\segmentation.py")) { throw "Open PowerShell in Day-19 first." }
-    Set-Location $repo
-    if (git status --porcelain) { throw "Review your existing changes first." }
-    git switch main
-    if ($LASTEXITCODE -ne 0) { throw "Could not switch to main." }
-    git pull --ff-only origin main
-    if ($LASTEXITCODE -ne 0) { throw "Pull failed." }
-    if (Test-Path ".\Day-19") { throw "Day-19 already exists. Review it before copying." }
-    Copy-Item -LiteralPath $src -Destination ".\Day-19" -Recurse
-    git add -- Day-19
-    git status --short
-}
-```
-
-Review the staged paths, then commit only this folder.
-
-```powershell
-git commit -m "Add Day 19 document and object segmentation with Streamlit" -- Day-19
-if ($LASTEXITCODE -eq 0) { git push origin main }
-```
