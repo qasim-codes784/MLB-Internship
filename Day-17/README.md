@@ -1,4 +1,4 @@
-# Day 17 · OCR Document Reader
+# Day 17  OCR Document Reader
 
 Read English text from an image with EasyOCR and Streamlit. Compare the original with the detected text and save a UTF-8 file using **Download .txt**.
 
