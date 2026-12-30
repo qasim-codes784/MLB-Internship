@@ -22,9 +22,9 @@ Daily work for my Machine Learning internship
 - Day 17: Project 1 (Smart Parking Lot Occupancy Analyzer)  Modular pipeline architecture ( preprocess.py ,  detector.py ,  occupancy.py , visualize.py, pipeline.py), YOLOv8 vehicle filtering, CLAHE preprocessing,   and polygon slot occupancy matching
 - Day 18: Project 1 (Smart Parking Lot Occupancy Analyzer)  Homography slot calibration ( slots.py ), ORB + RANSAC drone video stabilization ( video.py ), EMA + hysteresis temporal smoothing, vehicle counting mode,   and unified CLI ( main.py )
 - Project 1 (Day 19): Smart Parking Lot Occupancy Analyzer (Complete)
-- Day 20 to - Day 24 ball anotations (64000)
-- Day 25 run & test & validation (continue)
-- Day 26 to 29 A complete end-to-end playlist on Deep Learning where topics like ANN, CNN, and RNN are covered
-- Day 30 OCR Document Reader
-- Day 31 Feature Detection and Feature Matching
-- Day 19: Image Segmentation (see Day 19 folder)
+- Day 20: to - Day 24 ball anotations (64000)
+- Day 25: run & test & validation (continue)
+- Day 26: to 29 A complete end-to-end playlist on Deep Learning where topics like ANN, CNN, and RNN are covered
+- Day 30: OCR Document Reader
+- Day 31: Feature Detection and Feature Matching
+- Day 32: Image Segmentation 
