@@ -1,0 +1,39 @@
+sample,target,lighting
+01_field_notes,Ink,even
+02_receipt,Ink,gradient
+03_library_card,Ink,faint ink
+04_invoice,Ink,shadow
+05_ticket,Ink,gradient
+06_workshop,Ink,shadow
+07_travel_log,Page,even
+08_order,Page,shadow
+09_ring,Object,even
+10_bottle,Object,gradient
+11_leaf,Object,shadow
+12_touching_discs,Object,even
+13_tag,Object,low contrast
+14_key,Object,shadow
+15_spoon,Object,dark background
+16_coffee,Object,photograph
+17_coins,Object,photograph
+18_camera,Object,photograph
+19_dibco_01,Ink,handwritten scan
+20_dibco_02,Ink,handwritten scan
+21_dibco_03,Ink,handwritten scan
+22_dibco_04,Ink,handwritten scan
+23_dibco_05,Ink,handwritten scan
+24_dibco_06,Ink,handwritten scan
+25_dibco_07,Ink,handwritten scan
+26_dibco_08,Ink,handwritten scan
+27_dibco_09,Ink,handwritten scan
+28_dibco_10,Ink,handwritten scan
+29_apple_braeburn,Object,produce photo
+30_avocado_black,Object,produce photo
+31_banana,Object,produce photo
+32_cabbage_red,Object,produce photo
+33_carrot,Object,produce photo
+34_cherry,Object,produce photo
+35_cucumber,Object,produce photo
+36_ginger,Object,produce photo
+37_kiwi,Object,produce photo
+38_blackberry,Object,produce photo

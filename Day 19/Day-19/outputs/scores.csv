@@ -1,0 +1,39 @@
+sample,target,lighting,foreground,otsu_level,Binary,Adaptive,Otsu,selection,basis
+01_field_notes,Ink,even,Dark,53,1.0,0.999816,1.0,Binary,Max IoU
+02_receipt,Ink,gradient,Dark,149,0.120904,0.996839,0.094391,Adaptive,Max IoU
+03_library_card,Ink,faint ink,Dark,143,0.007209,0.999279,1.0,Otsu,Max IoU
+04_invoice,Ink,shadow,Dark,165,0.174693,0.998965,0.147887,Adaptive,Max IoU
+05_ticket,Ink,gradient,Dark,148,0.130579,0.997173,0.102679,Adaptive,Max IoU
+06_workshop,Ink,shadow,Dark,164,0.196973,0.998739,0.168121,Adaptive,Max IoU
+07_travel_log,Page,even,Light,150,0.998969,0.99958,0.999924,Otsu,Max IoU
+08_order,Page,shadow,Light,149,0.365882,0.999495,0.345109,Adaptive,Max IoU
+09_ring,Object,even,Dark,60,0.999967,0.150782,0.999967,Binary,Max IoU
+10_bottle,Object,gradient,Dark,142,0.27721,0.183577,0.262461,Binary,Max IoU
+11_leaf,Object,shadow,Dark,148,0.522737,0.151128,0.488071,Binary,Max IoU
+12_touching_discs,Object,even,Dark,111,0.999722,0.162093,0.999722,Binary,Max IoU
+13_tag,Object,low contrast,Dark,151,0.0,0.121507,0.999974,Otsu,Max IoU
+14_key,Object,shadow,Dark,154,0.374941,0.246666,0.340112,Binary,Max IoU
+15_spoon,Object,dark background,Light,53,0.999943,0.23746,0.999943,Binary,Max IoU
+16_coffee,Object,photograph,Light,105,,,,Otsu,Preview only
+17_coins,Object,photograph,Light,107,,,,Otsu,Preview only
+18_camera,Object,photograph,Dark,102,,,,Otsu,Preview only
+19_dibco_01,Ink,handwritten scan,Dark,114,0.837299,0.62976,0.872844,Otsu,Max IoU
+20_dibco_02,Ink,handwritten scan,Dark,132,0.643325,0.361381,0.667113,Otsu,Max IoU
+21_dibco_03,Ink,handwritten scan,Dark,122,0.898477,0.417784,0.898888,Otsu,Max IoU
+22_dibco_04,Ink,handwritten scan,Dark,147,0.685667,0.638452,0.753437,Otsu,Max IoU
+23_dibco_05,Ink,handwritten scan,Dark,121,0.945787,0.573912,0.937842,Binary,Max IoU
+24_dibco_06,Ink,handwritten scan,Dark,138,0.76382,0.424229,0.792257,Otsu,Max IoU
+25_dibco_07,Ink,handwritten scan,Dark,170,0.360622,0.604284,0.65351,Otsu,Max IoU
+26_dibco_08,Ink,handwritten scan,Dark,172,0.109174,0.576842,0.605028,Otsu,Max IoU
+27_dibco_09,Ink,handwritten scan,Dark,167,0.611004,0.660087,0.826134,Otsu,Max IoU
+28_dibco_10,Ink,handwritten scan,Dark,130,0.719096,0.587542,0.693111,Binary,Max IoU
+29_apple_braeburn,Object,produce photo,Dark,149,,,,Otsu,Preview only
+30_avocado_black,Object,produce photo,Dark,142,,,,Otsu,Preview only
+31_banana,Object,produce photo,Dark,178,,,,Otsu,Preview only
+32_cabbage_red,Object,produce photo,Dark,164,,,,Otsu,Preview only
+33_carrot,Object,produce photo,Dark,174,,,,Otsu,Preview only
+34_cherry,Object,produce photo,Dark,166,,,,Otsu,Preview only
+35_cucumber,Object,produce photo,Dark,142,,,,Otsu,Preview only
+36_ginger,Object,produce photo,Dark,192,,,,Otsu,Preview only
+37_kiwi,Object,produce photo,Dark,169,,,,Otsu,Preview only
+38_blackberry,Object,produce photo,Dark,137,,,,Otsu,Preview only

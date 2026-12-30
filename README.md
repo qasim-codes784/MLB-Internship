@@ -27,3 +27,4 @@ Daily work for my Machine Learning internship
 - Day 26 to 29 A complete end-to-end playlist on Deep Learning where topics like ANN, CNN, and RNN are covered
 - Day 30 OCR Document Reader
 - Day 31 Feature Detection and Feature Matching
+- Day 19: Image Segmentation (see Day 19 folder)
