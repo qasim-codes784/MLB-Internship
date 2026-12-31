@@ -1,0 +1,24 @@
+DAY-20 LOCAL VERIFICATION
+Platform: Linux x86_64, Python 3.12, CPU inference
+Model: YOLO11n; Ultralytics 8.3.230
+Streamlit: 1.69.0
+Tracker: BoT-SORT + ReID (six batch results included)
+Inference image size: 512; detector confidence: 0.10
+
+Streamlit server: /_stcore/health = ok; root HTTP status = 200
+Streamlit integration: real sample processing and three downloads passed.
+CLI alternative: ByteTrack on the 12-second bottles clip processed 144 frames and returned 6 unique IDs.
+
+Automated test results:
+test_sample_tracking (test_app.StreamlitTests.test_sample_tracking) ... ok
+test_all_input_output_pairs (test_outputs.BatchOutputTests.test_all_input_output_pairs) ... ok
+test_classroom_person_ids_persist (test_outputs.BatchOutputTests.test_classroom_person_ids_persist) ... ok
+test_observed_crossing_pair (test_outputs.BatchOutputTests.test_observed_crossing_pair) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 13.415s
+
+OK
+
+Crossing reference: pedestrians IDs 28 and 39 swapped relative horizontal order while keeping their identities. Both were visible in 33 of 34 frames (116–149); ID 28 was recovered after a one-frame gap at frame 131.
+Limitations: counts include false positives and fragmented tracks; no ground-truth labels were available. Public deployment was not created or validated.

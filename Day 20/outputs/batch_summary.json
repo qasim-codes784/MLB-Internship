@@ -1,0 +1,115 @@
+[
+  {
+    "input": "01_classroom.mp4",
+    "output": "01_classroom_tracked.mp4",
+    "model": "yolo11n.pt",
+    "tracker": "BoT-SORT + ReID",
+    "min_detection_confidence": 0.1,
+    "inference_size": 512,
+    "frames": 144,
+    "fps": 12.0,
+    "duration_seconds": 12.0,
+    "unique_ids": 25,
+    "peak_active_ids": 22,
+    "unique_by_class": {
+      "chair": 19,
+      "dining table": 1,
+      "person": 4,
+      "tv": 1
+    },
+    "processing_seconds": 14.55
+  },
+  {
+    "input": "02_pedestrian_hallway.mp4",
+    "output": "02_pedestrian_hallway_tracked.mp4",
+    "model": "yolo11n.pt",
+    "tracker": "BoT-SORT + ReID",
+    "min_detection_confidence": 0.1,
+    "inference_size": 512,
+    "frames": 180,
+    "fps": 12.0,
+    "duration_seconds": 15.0,
+    "unique_ids": 3,
+    "peak_active_ids": 3,
+    "unique_by_class": {
+      "person": 3
+    },
+    "processing_seconds": 9.56
+  },
+  {
+    "input": "03_mixed_traffic.mp4",
+    "output": "03_mixed_traffic_tracked.mp4",
+    "model": "yolo11n.pt",
+    "tracker": "BoT-SORT + ReID",
+    "min_detection_confidence": 0.1,
+    "inference_size": 512,
+    "frames": 300,
+    "fps": 12.0,
+    "duration_seconds": 25.0,
+    "unique_ids": 11,
+    "peak_active_ids": 4,
+    "unique_by_class": {
+      "boat": 1,
+      "car": 2,
+      "person": 8
+    },
+    "processing_seconds": 15.03
+  },
+  {
+    "input": "04_workers_crossing.mp4",
+    "output": "04_workers_crossing_tracked.mp4",
+    "model": "yolo11n.pt",
+    "tracker": "BoT-SORT + ReID",
+    "min_detection_confidence": 0.1,
+    "inference_size": 512,
+    "frames": 180,
+    "fps": 12.0,
+    "duration_seconds": 15.0,
+    "unique_ids": 5,
+    "peak_active_ids": 3,
+    "unique_by_class": {
+      "fire hydrant": 1,
+      "person": 3,
+      "sports ball": 1
+    },
+    "processing_seconds": 10.38
+  },
+  {
+    "input": "05_bottles.mp4",
+    "output": "05_bottles_tracked.mp4",
+    "model": "yolo11n.pt",
+    "tracker": "BoT-SORT + ReID",
+    "min_detection_confidence": 0.1,
+    "inference_size": 512,
+    "frames": 144,
+    "fps": 12.0,
+    "duration_seconds": 12.0,
+    "unique_ids": 6,
+    "peak_active_ids": 5,
+    "unique_by_class": {
+      "bottle": 4,
+      "dining table": 1,
+      "person": 1
+    },
+    "processing_seconds": 7.64
+  },
+  {
+    "input": "06_pedestrian_crossing.mp4",
+    "output": "06_pedestrian_crossing_tracked.mp4",
+    "model": "yolo11n.pt",
+    "tracker": "BoT-SORT + ReID",
+    "min_detection_confidence": 0.1,
+    "inference_size": 512,
+    "frames": 180,
+    "fps": 10.0,
+    "duration_seconds": 18.0,
+    "unique_ids": 26,
+    "peak_active_ids": 12,
+    "unique_by_class": {
+      "car": 1,
+      "person": 24,
+      "truck": 1
+    },
+    "processing_seconds": 14.56
+  }
+]

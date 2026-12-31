@@ -1,0 +1,56 @@
+{
+  "input": "04_workers_crossing.mp4",
+  "output": "04_workers_crossing_tracked.mp4",
+  "model": "yolo11n.pt",
+  "tracker": "BoT-SORT + ReID",
+  "min_detection_confidence": 0.1,
+  "inference_size": 512,
+  "frames": 180,
+  "fps": 12.0,
+  "duration_seconds": 15.0,
+  "unique_ids": 5,
+  "peak_active_ids": 3,
+  "unique_by_class": {
+    "fire hydrant": 1,
+    "person": 3,
+    "sports ball": 1
+  },
+  "processing_seconds": 10.38,
+  "tracks": [
+    {
+      "id": 1,
+      "class": "person",
+      "first_frame": 1,
+      "last_frame": 23,
+      "detections": 23
+    },
+    {
+      "id": 7,
+      "class": "person",
+      "first_frame": 64,
+      "last_frame": 172,
+      "detections": 109
+    },
+    {
+      "id": 9,
+      "class": "person",
+      "first_frame": 65,
+      "last_frame": 180,
+      "detections": 115
+    },
+    {
+      "id": 18,
+      "class": "sports ball",
+      "first_frame": 111,
+      "last_frame": 113,
+      "detections": 3
+    },
+    {
+      "id": 21,
+      "class": "fire hydrant",
+      "first_frame": 148,
+      "last_frame": 149,
+      "detections": 2
+    }
+  ]
+}

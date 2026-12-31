@@ -1,0 +1,98 @@
+{
+  "input": "03_mixed_traffic.mp4",
+  "output": "03_mixed_traffic_tracked.mp4",
+  "model": "yolo11n.pt",
+  "tracker": "BoT-SORT + ReID",
+  "min_detection_confidence": 0.1,
+  "inference_size": 512,
+  "frames": 300,
+  "fps": 12.0,
+  "duration_seconds": 25.0,
+  "unique_ids": 11,
+  "peak_active_ids": 4,
+  "unique_by_class": {
+    "boat": 1,
+    "car": 2,
+    "person": 8
+  },
+  "processing_seconds": 15.03,
+  "tracks": [
+    {
+      "id": 1,
+      "class": "person",
+      "first_frame": 26,
+      "last_frame": 74,
+      "detections": 39
+    },
+    {
+      "id": 4,
+      "class": "person",
+      "first_frame": 52,
+      "last_frame": 72,
+      "detections": 21
+    },
+    {
+      "id": 5,
+      "class": "person",
+      "first_frame": 52,
+      "last_frame": 73,
+      "detections": 22
+    },
+    {
+      "id": 7,
+      "class": "person",
+      "first_frame": 211,
+      "last_frame": 274,
+      "detections": 64
+    },
+    {
+      "id": 9,
+      "class": "car",
+      "first_frame": 251,
+      "last_frame": 300,
+      "detections": 49
+    },
+    {
+      "id": 12,
+      "class": "person",
+      "first_frame": 263,
+      "last_frame": 299,
+      "detections": 27
+    },
+    {
+      "id": 13,
+      "class": "boat",
+      "first_frame": 265,
+      "last_frame": 266,
+      "detections": 2
+    },
+    {
+      "id": 16,
+      "class": "person",
+      "first_frame": 283,
+      "last_frame": 283,
+      "detections": 1
+    },
+    {
+      "id": 18,
+      "class": "car",
+      "first_frame": 285,
+      "last_frame": 285,
+      "detections": 1
+    },
+    {
+      "id": 19,
+      "class": "person",
+      "first_frame": 289,
+      "last_frame": 300,
+      "detections": 8
+    },
+    {
+      "id": 21,
+      "class": "person",
+      "first_frame": 290,
+      "last_frame": 300,
+      "detections": 7
+    }
+  ]
+}

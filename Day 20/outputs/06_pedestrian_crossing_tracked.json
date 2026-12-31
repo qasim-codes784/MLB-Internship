@@ -1,0 +1,203 @@
+{
+  "input": "06_pedestrian_crossing.mp4",
+  "output": "06_pedestrian_crossing_tracked.mp4",
+  "model": "yolo11n.pt",
+  "tracker": "BoT-SORT + ReID",
+  "min_detection_confidence": 0.1,
+  "inference_size": 512,
+  "frames": 180,
+  "fps": 10.0,
+  "duration_seconds": 18.0,
+  "unique_ids": 26,
+  "peak_active_ids": 12,
+  "unique_by_class": {
+    "car": 1,
+    "person": 24,
+    "truck": 1
+  },
+  "processing_seconds": 14.56,
+  "tracks": [
+    {
+      "id": 1,
+      "class": "person",
+      "first_frame": 1,
+      "last_frame": 26,
+      "detections": 26
+    },
+    {
+      "id": 2,
+      "class": "person",
+      "first_frame": 1,
+      "last_frame": 154,
+      "detections": 136
+    },
+    {
+      "id": 3,
+      "class": "person",
+      "first_frame": 1,
+      "last_frame": 180,
+      "detections": 145
+    },
+    {
+      "id": 4,
+      "class": "car",
+      "first_frame": 1,
+      "last_frame": 180,
+      "detections": 180
+    },
+    {
+      "id": 5,
+      "class": "truck",
+      "first_frame": 1,
+      "last_frame": 180,
+      "detections": 180
+    },
+    {
+      "id": 6,
+      "class": "person",
+      "first_frame": 1,
+      "last_frame": 180,
+      "detections": 175
+    },
+    {
+      "id": 8,
+      "class": "person",
+      "first_frame": 12,
+      "last_frame": 79,
+      "detections": 68
+    },
+    {
+      "id": 9,
+      "class": "person",
+      "first_frame": 19,
+      "last_frame": 180,
+      "detections": 162
+    },
+    {
+      "id": 10,
+      "class": "person",
+      "first_frame": 19,
+      "last_frame": 19,
+      "detections": 1
+    },
+    {
+      "id": 11,
+      "class": "person",
+      "first_frame": 25,
+      "last_frame": 28,
+      "detections": 4
+    },
+    {
+      "id": 16,
+      "class": "person",
+      "first_frame": 30,
+      "last_frame": 33,
+      "detections": 4
+    },
+    {
+      "id": 17,
+      "class": "person",
+      "first_frame": 36,
+      "last_frame": 43,
+      "detections": 4
+    },
+    {
+      "id": 19,
+      "class": "person",
+      "first_frame": 41,
+      "last_frame": 180,
+      "detections": 139
+    },
+    {
+      "id": 20,
+      "class": "person",
+      "first_frame": 41,
+      "last_frame": 50,
+      "detections": 10
+    },
+    {
+      "id": 26,
+      "class": "person",
+      "first_frame": 60,
+      "last_frame": 65,
+      "detections": 6
+    },
+    {
+      "id": 28,
+      "class": "person",
+      "first_frame": 62,
+      "last_frame": 149,
+      "detections": 82
+    },
+    {
+      "id": 33,
+      "class": "person",
+      "first_frame": 81,
+      "last_frame": 82,
+      "detections": 2
+    },
+    {
+      "id": 34,
+      "class": "person",
+      "first_frame": 84,
+      "last_frame": 85,
+      "detections": 2
+    },
+    {
+      "id": 35,
+      "class": "person",
+      "first_frame": 87,
+      "last_frame": 174,
+      "detections": 85
+    },
+    {
+      "id": 36,
+      "class": "person",
+      "first_frame": 91,
+      "last_frame": 92,
+      "detections": 2
+    },
+    {
+      "id": 39,
+      "class": "person",
+      "first_frame": 116,
+      "last_frame": 180,
+      "detections": 59
+    },
+    {
+      "id": 41,
+      "class": "person",
+      "first_frame": 134,
+      "last_frame": 180,
+      "detections": 46
+    },
+    {
+      "id": 43,
+      "class": "person",
+      "first_frame": 148,
+      "last_frame": 180,
+      "detections": 29
+    },
+    {
+      "id": 46,
+      "class": "person",
+      "first_frame": 155,
+      "last_frame": 180,
+      "detections": 22
+    },
+    {
+      "id": 53,
+      "class": "person",
+      "first_frame": 163,
+      "last_frame": 164,
+      "detections": 2
+    },
+    {
+      "id": 54,
+      "class": "person",
+      "first_frame": 167,
+      "last_frame": 174,
+      "detections": 7
+    }
+  ]
+}

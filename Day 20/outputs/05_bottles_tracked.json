@@ -1,0 +1,63 @@
+{
+  "input": "05_bottles.mp4",
+  "output": "05_bottles_tracked.mp4",
+  "model": "yolo11n.pt",
+  "tracker": "BoT-SORT + ReID",
+  "min_detection_confidence": 0.1,
+  "inference_size": 512,
+  "frames": 144,
+  "fps": 12.0,
+  "duration_seconds": 12.0,
+  "unique_ids": 6,
+  "peak_active_ids": 5,
+  "unique_by_class": {
+    "bottle": 4,
+    "dining table": 1,
+    "person": 1
+  },
+  "processing_seconds": 7.64,
+  "tracks": [
+    {
+      "id": 1,
+      "class": "bottle",
+      "first_frame": 1,
+      "last_frame": 84,
+      "detections": 84
+    },
+    {
+      "id": 2,
+      "class": "bottle",
+      "first_frame": 1,
+      "last_frame": 144,
+      "detections": 144
+    },
+    {
+      "id": 3,
+      "class": "bottle",
+      "first_frame": 1,
+      "last_frame": 144,
+      "detections": 144
+    },
+    {
+      "id": 4,
+      "class": "dining table",
+      "first_frame": 1,
+      "last_frame": 144,
+      "detections": 144
+    },
+    {
+      "id": 5,
+      "class": "person",
+      "first_frame": 71,
+      "last_frame": 144,
+      "detections": 18
+    },
+    {
+      "id": 9,
+      "class": "bottle",
+      "first_frame": 138,
+      "last_frame": 144,
+      "detections": 7
+    }
+  ]
+}

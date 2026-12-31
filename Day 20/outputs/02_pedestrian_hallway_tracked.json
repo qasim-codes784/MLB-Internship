@@ -1,0 +1,40 @@
+{
+  "input": "02_pedestrian_hallway.mp4",
+  "output": "02_pedestrian_hallway_tracked.mp4",
+  "model": "yolo11n.pt",
+  "tracker": "BoT-SORT + ReID",
+  "min_detection_confidence": 0.1,
+  "inference_size": 512,
+  "frames": 180,
+  "fps": 12.0,
+  "duration_seconds": 15.0,
+  "unique_ids": 3,
+  "peak_active_ids": 3,
+  "unique_by_class": {
+    "person": 3
+  },
+  "processing_seconds": 9.56,
+  "tracks": [
+    {
+      "id": 5,
+      "class": "person",
+      "first_frame": 27,
+      "last_frame": 96,
+      "detections": 70
+    },
+    {
+      "id": 6,
+      "class": "person",
+      "first_frame": 27,
+      "last_frame": 87,
+      "detections": 61
+    },
+    {
+      "id": 7,
+      "class": "person",
+      "first_frame": 71,
+      "last_frame": 71,
+      "detections": 1
+    }
+  ]
+}
