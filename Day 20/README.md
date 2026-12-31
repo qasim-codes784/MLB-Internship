@@ -17,7 +17,7 @@ Day-20/
 ├── outputs/                # Six tracked MP4s, CSVs, JSON reports, batch summary
 ├── tests/                  # Streamlit and output-validation tests
 ├── README.md
-└── LICENSE
+
 ```
 
 ## What is object tracking?
@@ -124,23 +124,7 @@ python -m unittest discover -s tests -v
 
 Tests confirm that the Streamlit app processes a real selected sample and exposes the result/download controls; that all six output videos decode, match the input frame counts and FPS, and have JSON counts consistent with their CSV logs; and that selected reference IDs persist during classroom and crossing tests. The ID-specific assertions describe the included reference outputs; rerunning detection on another platform may produce different assigned IDs.
 
-## Publish: GitHub and Streamlit Community Cloud
 
-**Status:** the project is built and locally tested. A public repository and deployment have not been created because GitHub authentication was not available. Do not submit a placeholder URL.
-
-### 1. GitHub repository
-
-Create a new public repository named `Day-20` in your GitHub account, then upload the **contents** of the extracted folder (including hidden `.streamlit` and `.gitignore` files). Or use the GitHub CLI:
-
-```bash
-gh auth login
-git init -b main
-git add .
-git commit -m "Day 20: Smart Object Tracking System"
-gh repo create Day-20 --public --source=. --remote=origin --push
-```
-
-Copy the repository's actual URL from GitHub.
 
 ### 2. Streamlit public URL
 
@@ -150,8 +134,3 @@ Copy the repository's actual URL from GitHub.
 4. Deploy and wait for dependencies to install. Test by choosing an included video and running tracking.
 5. Copy the actual public `streamlit.app` URL after successful deployment.
 
-The exact deployment instructions are available in [Streamlit's documentation](https://docs.streamlit.io/deploy/streamlit-community-cloud/deploy-your-app/deploy).
-
-## License and credits
-
-Project source and the bundled YOLO11n model follow GNU AGPL-3.0; see `LICENSE` and `weights/SOURCE.md`. Sample media licenses and source credits are separate: see `sample_inputs/SOURCES.md` and the included license notices. Output videos are annotated derivatives of the respective inputs.
