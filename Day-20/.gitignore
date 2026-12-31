@@ -1,0 +1,11 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+*.mp4
+*.zip
+*.pt
+ball_labels/
+images/
+clean_frames/
+_deleted/

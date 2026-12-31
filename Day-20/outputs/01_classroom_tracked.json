@@ -1,0 +1,197 @@
+{
+  "input": "01_classroom.mp4",
+  "output": "01_classroom_tracked.mp4",
+  "model": "yolo11n.pt",
+  "tracker": "BoT-SORT + ReID",
+  "min_detection_confidence": 0.1,
+  "inference_size": 512,
+  "frames": 144,
+  "fps": 12.0,
+  "duration_seconds": 12.0,
+  "unique_ids": 25,
+  "peak_active_ids": 22,
+  "unique_by_class": {
+    "chair": 19,
+    "dining table": 1,
+    "person": 4,
+    "tv": 1
+  },
+  "processing_seconds": 14.55,
+  "tracks": [
+    {
+      "id": 1,
+      "class": "person",
+      "first_frame": 1,
+      "last_frame": 144,
+      "detections": 144
+    },
+    {
+      "id": 2,
+      "class": "person",
+      "first_frame": 1,
+      "last_frame": 144,
+      "detections": 144
+    },
+    {
+      "id": 3,
+      "class": "person",
+      "first_frame": 1,
+      "last_frame": 144,
+      "detections": 144
+    },
+    {
+      "id": 4,
+      "class": "person",
+      "first_frame": 1,
+      "last_frame": 144,
+      "detections": 144
+    },
+    {
+      "id": 5,
+      "class": "chair",
+      "first_frame": 1,
+      "last_frame": 144,
+      "detections": 144
+    },
+    {
+      "id": 6,
+      "class": "chair",
+      "first_frame": 1,
+      "last_frame": 144,
+      "detections": 144
+    },
+    {
+      "id": 7,
+      "class": "chair",
+      "first_frame": 1,
+      "last_frame": 144,
+      "detections": 144
+    },
+    {
+      "id": 8,
+      "class": "chair",
+      "first_frame": 1,
+      "last_frame": 144,
+      "detections": 144
+    },
+    {
+      "id": 9,
+      "class": "chair",
+      "first_frame": 1,
+      "last_frame": 144,
+      "detections": 144
+    },
+    {
+      "id": 10,
+      "class": "chair",
+      "first_frame": 1,
+      "last_frame": 144,
+      "detections": 140
+    },
+    {
+      "id": 11,
+      "class": "chair",
+      "first_frame": 1,
+      "last_frame": 144,
+      "detections": 144
+    },
+    {
+      "id": 12,
+      "class": "chair",
+      "first_frame": 1,
+      "last_frame": 144,
+      "detections": 144
+    },
+    {
+      "id": 13,
+      "class": "tv",
+      "first_frame": 1,
+      "last_frame": 144,
+      "detections": 144
+    },
+    {
+      "id": 14,
+      "class": "chair",
+      "first_frame": 1,
+      "last_frame": 144,
+      "detections": 144
+    },
+    {
+      "id": 15,
+      "class": "chair",
+      "first_frame": 1,
+      "last_frame": 144,
+      "detections": 144
+    },
+    {
+      "id": 16,
+      "class": "chair",
+      "first_frame": 1,
+      "last_frame": 144,
+      "detections": 144
+    },
+    {
+      "id": 17,
+      "class": "chair",
+      "first_frame": 1,
+      "last_frame": 144,
+      "detections": 144
+    },
+    {
+      "id": 19,
+      "class": "chair",
+      "first_frame": 5,
+      "last_frame": 144,
+      "detections": 140
+    },
+    {
+      "id": 21,
+      "class": "dining table",
+      "first_frame": 9,
+      "last_frame": 144,
+      "detections": 130
+    },
+    {
+      "id": 22,
+      "class": "chair",
+      "first_frame": 12,
+      "last_frame": 144,
+      "detections": 133
+    },
+    {
+      "id": 26,
+      "class": "chair",
+      "first_frame": 104,
+      "last_frame": 110,
+      "detections": 7
+    },
+    {
+      "id": 29,
+      "class": "chair",
+      "first_frame": 114,
+      "last_frame": 119,
+      "detections": 6
+    },
+    {
+      "id": 31,
+      "class": "chair",
+      "first_frame": 118,
+      "last_frame": 144,
+      "detections": 27
+    },
+    {
+      "id": 32,
+      "class": "chair",
+      "first_frame": 120,
+      "last_frame": 124,
+      "detections": 5
+    },
+    {
+      "id": 36,
+      "class": "chair",
+      "first_frame": 137,
+      "last_frame": 144,
+      "detections": 8
+    }
+  ]
+}
